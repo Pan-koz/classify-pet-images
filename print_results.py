@@ -77,7 +77,7 @@ def print_results(results_dic, results_stats_dic, model,
         print("\nINCORRECTLY CLASSIFIED DOGS:")
 
         for key in results_dic:
-            if results_dic[key][3] == 1 and results_dic[key][4] == 0:
+            if results_dic[key][3] != results_dic[key][4]:
                 print("Pet Image:", key,
                       "   Label:", results_dic[key][0],
                       "   Classifier:", results_dic[key][1])
